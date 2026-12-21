@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EmoVoice - Technical</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
@@ -61,7 +61,7 @@
     </nav>
 
     <!-- HERO SECTION -->
-    <section class="technical-hero" style="background: url('{{ url_for('static', filename='IMAGES/EMOTION FACES.jpg') }}') center/cover no-repeat; position: relative;">
+    <section class="technical-hero" style="background: url('{{ url_for('static', filename='images/EMOTION FACES.jpg') }}') center/cover no-repeat; position: relative;">
         <div class="hero-overlay" style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.7);"></div>
         <div class="hero-content" style="position: relative; z-index: 1; text-align: center; color: #fff;">
             <h1>Technical Architecture</h1>
@@ -119,7 +119,7 @@
                         </ul>
                     </div>
                     <div class="dataset-visual">
-                        <img src="{{ url_for('static', filename='IMAGES/Screenshot 2025-04-21 210048.png') }}" alt="Dataset Visualization" class="dataset-image">
+                        <img src="{{ url_for('static', filename='images/Screenshot 2025-04-21 210048.png') }}" alt="Dataset Visualization" class="dataset-image">
                     </div>
                 </div>
             </div>
@@ -203,8 +203,8 @@
             const image = document.getElementById('comparisonImage');
 
             image.src = type === 'traditional'
-                ? "{{ url_for('static', filename='IMAGES/Traditional.png') }}"
-                : "{{ url_for('static', filename='IMAGES/Deep.png') }}";
+                ? "{{ url_for('static', filename='images/Traditional.png') }}"
+                : "{{ url_for('static', filename='images/Deep.png') }}";
 
             modal.classList.add('active');
         }

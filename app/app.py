@@ -9,9 +9,14 @@ from werkzeug.utils import secure_filename
 app = Flask(__name__)
 CORS(app)
 
+# Paths
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODEL_PATH = os.path.join(BASE_DIR, "models", "model.h5")
+UPLOAD_DIR = os.path.join(BASE_DIR, "uploads")
+
 # Model
 from tensorflow.keras.models import load_model
-model = load_model("model.h5")  
+model = load_model(MODEL_PATH)  
 
 
 model.compile(optimizer='adam', loss='categorical_crossentropy', metrics=['accuracy'])
@@ -90,7 +95,7 @@ def predict():
         return jsonify({'error': error_msg}), 400
     
     # Create uploads directory if it doesn't exist
-    upload_dir = 'uploads'
+    upload_dir = UPLOAD_DIR
     os.makedirs(upload_dir, exist_ok=True)
     
     # Save the file temporarily

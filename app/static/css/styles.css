@@ -275,7 +275,7 @@ footer {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('IMAGES/Screenshot 2025-04-21 210048.png');
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/Screenshot 2025-04-21 210048.png');
   background-size: cover;
   background-position: center;
   color: white;
@@ -573,7 +573,7 @@ footer {
 
 /* About Page Specific Styles */
 .about-hero {
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('IMAGES/EMOTION FACES.jpg');
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/EMOTION FACES.jpg');
   background-size: cover;
   background-position: center;
   height: 50vh;
@@ -782,7 +782,7 @@ footer {
 
 /* Demo Page Specific Styles */
 .demo-hero {
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('IMAGES/EMOTION FACES.jpg');
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/EMOTION FACES.jpg');
   background-size: cover;
   background-position: center;
   height: 40vh;
@@ -829,7 +829,7 @@ footer {
     right: 0;
     bottom: 0;
     background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
-                url('IMAGES/EMOTION FACES.jpg');
+                url('../images/EMOTION FACES.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -1240,7 +1240,7 @@ footer {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('IMAGES/Screenshot 2025-04-21 210048.png');
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/Screenshot 2025-04-21 210048.png');
   background-size: cover;
   background-position: center;
   color: white;
