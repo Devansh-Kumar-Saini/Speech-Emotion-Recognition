@@ -4,9 +4,9 @@
 
 **An end-to-end deep learning system that detects human emotions from speech using a hybrid CNN+BiLSTM architecture and a Flask web interface.**
 
-[![Python](https://img.shields.io/badge/Python-3.10.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](runtime.txt)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.14.0-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](requirements.txt)
-[![Flask](https://img.shields.io/badge/Flask-2.3.3-000000?style=for-the-badge&logo=flask&logoColor=white)](app/app.py)
+[![Python](https://img.shields.io/badge/Python-3.12.10-3776AB?style=for-the-badge&logo=python&logoColor=white)](runtime.txt)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.22.0-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](requirements.txt)
+[![Flask](https://img.shields.io/badge/Flask-3.1.3-000000?style=for-the-badge&logo=flask&logoColor=white)](app/app.py)
 [![Test Accuracy](https://img.shields.io/badge/Test%20Accuracy-94.48%25-2EA043?style=for-the-badge)](#performance--evaluation)
 [![Research Paper](https://img.shields.io/badge/ICCK%20Paper-Read%20Now-1E40AF?style=for-the-badge)](https://www.icck.org/article/abs/tmi.2025.306750)
 
@@ -137,7 +137,7 @@ flowchart LR
 
 ## 🚀 Running the App
 
-Install dependencies from [`requirements.txt`](requirements.txt) (Python `3.10.11`):
+Install dependencies from [`requirements.txt`](requirements.txt) (Python `3.12.10`):
 
 ```bash
 pip install -r requirements.txt
